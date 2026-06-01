@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+  
+  body {
+    @apply bg-primary-black text-text-primary font-space;
+    background-image: 
+      radial-gradient(circle at 20% 80%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
+  }
+  
+  html {
+    @apply scroll-smooth;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-neon-purple to-dark-purple text-text-primary px-4 py-2 rounded-full font-orbitron font-semibold transition-all duration-300 hover:shadow-glow hover:-translate-y-0.5;
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent border-2 border-silver text-silver px-4 py-2 rounded-full font-orbitron font-semibold transition-all duration-300 hover:bg-silver hover:text-primary-black hover:-translate-y-0.5;
+  }
+  
+  .input-field {
+    @apply bg-secondary-black border border-medium-grey rounded-lg px-3 py-2 text-text-primary focus:border-neon-purple focus:outline-none focus:ring-1 focus:ring-neon-purple transition-colors;
+  }
+  
+  .card {
+    @apply bg-gradient-to-br from-secondary-black to-dark-grey border border-medium-grey rounded-xl p-4 shadow-lg transition-all duration-300 hover:shadow-glow hover:-translate-y-1;
+  }
+}
